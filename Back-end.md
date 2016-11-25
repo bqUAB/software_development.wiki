@@ -1,0 +1,1 @@
+This part contains the development information about the back-end part of the application
