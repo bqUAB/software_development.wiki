@@ -1,4 +1,4 @@
-Contents
+# Contents
 * [[Home|Home]]
 * [[Getting Started|Getting-Started]]
 * [[Front-end|Front-end]]
