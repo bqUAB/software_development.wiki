@@ -6,5 +6,5 @@
   * [[REST API|REST-API]]
 * [[Back-end|Back-end]]
   * [[PHP|PHP]]
-    *[[Photos|Photos]]
+    * [[Photos|Photos]]
   * [[MySQL|MySQL]]
