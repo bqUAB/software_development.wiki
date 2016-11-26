@@ -1,6 +1,8 @@
 # Software Development Wiki
-Welcome to the software_development wiki!
+Welcome to the Software Development wiki! This wiki is going to detail how we build a web application to solve a problem that a warehouse's storage system has.
+
+**_For Contributors only:_** _For the specific GitHub wiki's commands follow [GitHub Wikis](https://help.github.com/articles/about-github-wikis/) and [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) guidelines._
+## Background
+This is a project for the class of Software Development and Quality Assurance at the UAB. The web application tries to solve the surplus problem that a warehouse's storage system has; so we are developing a web app that can tell whether the product is in the catalogue or not. The web app will take into account parameters of classification such as gender, type of clothes, brand, color.
 
 This wiki's scheme and layout is based on the Wiki Book [Non-Programmer's Tutorial for Python 2.6](https://en.wikibooks.org/w/index.php?title=Non-Programmer%27s_Tutorial_for_Python_2.6&stable=1)
-
-For the specific GitHub wiki's commands follow [this](https://help.github.com/articles/about-github-wikis/) ande [this](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) guidelines.
