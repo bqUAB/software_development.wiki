@@ -1,5 +1,5 @@
 # Previous Requirements
-# OS
+## OS
 Windows 10
 ## IDE installation
 A recommended IDE is eclipse with php and javascript modules activated.
