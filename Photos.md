@@ -1,6 +1,9 @@
 # Taking a picture with the iPad's camera
 We are going to use the HTML5 element \<input\> to create the control to take a picture with the iPad's camera using the Google Chrome web browser.
 Click [here](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input) for more information about <input>.
+
+Inline:
+
 # Compressing the image before saving
 
 # Saving the image to Google Drive
