@@ -5,3 +5,11 @@ A recommended IDE is eclipse with php and javascript modules activated.
 A recommended stack is XAMPP. This software has a web server, php, and a mariaDB database.
 ## GitHub installation
 You first need to create an account at GitHub and then download and install it.
+## Google Drive
+For this web app we will use Google Drive for Windows to store the images in a public folder. This means that the images can be accessed by just pointing to a web address. To create a public folder in Google Drive:
+
+1. Create a new folder and then right click it and share it.
+2. On the sharing options select Advanced Configuration.
+3. Change Who has access to Everyone who has the link.
+
+That link is going to be used in the application to retrieve the images to display.
