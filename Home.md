@@ -7,4 +7,4 @@ This wiki's scheme and layout is based on the Wiki Book [Non-Programmer's Tutori
 
 ## For Contributors only
 For the specific GitHub wiki's commands follow [GitHub Wikis](https://help.github.com/articles/about-github-wikis/) and [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) guidelines.
-The project process, discussions, decisions and related information is detailed in the [project tab](https://github.com/bqUAB/software_development/projects/1).
+The web application process, discussions, decisions and related information is detailed in the [project tab](https://github.com/bqUAB/software_development/projects/1). More information about GitHub's projects [here](https://help.github.com/articles/about-projects/)
