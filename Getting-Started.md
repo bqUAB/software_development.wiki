@@ -1,13 +1,10 @@
 # Previous Requirements
-## OS
-Windows 10
-## IDE installation
-A recommended IDE is eclipse with php and javascript modules activated.
-## Web Server installation
-A recommended stack is XAMPP. This software has a web server, php, and a mariaDB database.
-## GitHub installation
-You first need to create an account at GitHub.com and then download and install the GitHub software.
+We recommend (but it is not mandatory) the following development environment:
 
+1. **Development OS:** Windows 10
+1. **Development IDE:** eclipse with php and javascript modules activated.
+1. **Web stack:** XAMPP. This software has a web server, php, and a mariaDB database.
+1. **Git:** You first need to create an account at GitHub.com and then download and install the GitHub software.
 
 ## Google Drive
 This approach is not longer used. The reason is that Google Drive support for web servers has been deprecated.
