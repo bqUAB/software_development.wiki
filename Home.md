@@ -5,6 +5,6 @@ This is a project for the class of Software Development and Quality Assurance at
 
 This wiki's scheme and layout is based on the Wiki Book [Non-Programmer's Tutorial for Python 2.6](https://en.wikibooks.org/w/index.php?title=Non-Programmer%27s_Tutorial_for_Python_2.6&stable=1)
 
-## For Contributors only
+## For contributors only
 For the specific GitHub wiki's commands follow [GitHub Wikis](https://help.github.com/articles/about-github-wikis/) and [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) guidelines.
-The web application process, discussions, decisions and related information is detailed in the [project tab](https://github.com/bqUAB/software_development/projects/1). More information about GitHub's projects [here](https://help.github.com/articles/about-projects/)
+The web application process, discussions, decisions and related information is detailed in the [project tab](https://github.com/bqUAB/software_development/projects/1). More information about GitHub's projects [here](https://help.github.com/articles/about-projects/).
