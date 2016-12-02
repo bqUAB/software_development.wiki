@@ -1,35 +1,53 @@
 # Previous Requirements
 We recommend (but it is not mandatory) the following development environment:
 
-1. **Development OS:** Windows 10
+1. **Development OS:** Windows 10.
 1. **Development IDE:** PhpStorm.
 1. **Web stack:** XAMPP. This software has a web server, php, and a mariaDB database.
-1. **Git:** You first need to create an account at GitHub.com and then download and install the GitHub software.
+1. **Git:** GitHub. You first need to create an account at GitHub.com and then download and install the GitHub software.
+
+## Setting up GitHub in PhpStorm
+File->Settings->Version Control->GitHub
+
+Choose the Auth Type: Token
+
+Create API token
+
+Log in with your credentials.
 
 ## Setting up git in PhpStorm
-Configure git:
 
-File->Default Settings-> Version Control->git
+File->Default Settings->Version Control->git
 
 Setting the path for Windows 10:
 
-C:\Users\<username>\AppData\Local\GitHub\PortableGit_<numbersandletters>\cmd\git.exe
+`C:\Users\<username>\AppData\Local\GitHub\PortableGit_<numbersandletters>\cmd\git.exe`
 
-## Codestyle
-Options available
+## Creating a new project
+We need to create a new project from a GitHub repository.
 
-1. [Php Sniffer Tool](https://www.jetbrains.com/help/phpstorm/2016.2/using-php-code-sniffer-tool.html)
-1. [Php Checkstyle](https://github.com/PHPCheckstyle/phpcheckstyle)
-1. [Php Code checker](http://phpcodechecker.com/)
-1. [Php Beautifier](http://www.cleancss.com/php-beautify/?_ga=1.34520289.1710471924.1480661091)
+VCS->Checkout from Version Control->GitHub
 
+You choose the desired repository and clone it to your PhpStorm's Projects. For more information click [here](https://www.jetbrains.com/help/phpstorm/2016.2/cloning-a-repository-from-github.html).
 
-## Google Drive
-This approach is not longer used. The reason is that Google Drive support for web servers has been deprecated.
-~~For this web app we will use Google Drive for Windows to store the images in a public folder. This means that the images can be accessed by just pointing to a web address. To create a public folder in Google Drive:~~
+## PHP Code Sniffer
+PhpStorm provides code style check through integration with the PHP Code Sniffer tool, which validates the code for consistence with a coding standard of your choice.
 
-~~1. Create a new folder and then right click it and share it.~~
-~~2. On the sharing options select Advanced Configuration.~~
-~~3. Change Who has access to Everyone who has the link.~~
+Open an administrator cmd window and type
 
-~~That link is going to be used in the application to retrieve the images to display.~~
+`>cd c:\path\to\xampp\php`
+
+`>pear install PHP_CodeSniffer`
+
+Once it's installed you need to tell PhpStorm to use it.
+
+File->Languages&Frameworks->Code Sniffer->Configuration->...
+
+Specify the path to the Code Sniffer file:
+
+`path\to\xampp\php\phpcs.bat`
+
+## API
+We use Swagger with the addition of a plugin.
+
+File->Default Settings->Plugins->Browse repositories->Swagger Plugin->Install
