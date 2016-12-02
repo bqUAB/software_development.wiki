@@ -1,58 +1,58 @@
 # Previous Requirements
+
 We recommend (but it is not mandatory) the following development environment:
 
 1. **Development OS:** Windows 10.
 1. **Development IDE:** PhpStorm.
-1. **Web stack:** XAMPP. This software has a web server, php, and a mariaDB database.
+1. **Web stack:** XAMPP. This software has a web server, php, and a mariaDB database (formerly MySQL).
 1. **Git:** GitHub. You first need to create an account at GitHub.com and then download and install the GitHub software.
 
 ## Setting up GitHub in PhpStorm
-File->Settings->Version Control->GitHub
-
-Choose the Auth Type: Token
-
-Create API token
-
-Log in with your credentials.
+1. File->Settings->Version Control->GitHub
+1. Choose the **Auth Type**: Token
+1. Create API token
+1. Log in with your credentials.
 
 ## Setting up git in PhpStorm
 
-File->Default Settings->Version Control->git
-
-Setting the path for Windows 10:
-
+1. File->Default Settings->Version Control->git
+1. Setting the path for Windows 10:
 `C:\Users\<username>\AppData\Local\GitHub\PortableGit_<numbersandletters>\cmd\git.exe`
 
 ## Importing the GitHub repository as a PhpStorm project
-We need to create a new project from a GitHub repository.
+1. Create a new project from a GitHub repository.
+1. VCS->Checkout from Version Control->GitHub
+1. Choose the desired repository and clone it to your PhpStorm's Projects.
+ 
+For a detailed guide click [here](https://www.jetbrains.com/help/phpstorm/2016.2/cloning-a-repository-from-github.html).
 
-VCS->Checkout from Version Control->GitHub
-
-You choose the desired repository and clone it to your PhpStorm's Projects. For more information click [here](https://www.jetbrains.com/help/phpstorm/2016.2/cloning-a-repository-from-github.html).
-
-## Setting the PHP interpreter
-File->Languages&Frameworks->PHP->CLI Interpreter->...->+ (Green plus)->PHP executable->Other Local...
-
-Specify the path to the PHP executable:
-
+## Setting up the PHP interpreter
+1. File->Languages&Frameworks->PHP->CLI Interpreter->...->+ (Green plus)->Other Local...->PHP executable->...
+1. Specify the path to the PHP executable:
 `path\to\xampp\php\php.exe`
 
-## PHP Code Sniffer
+## Setting up PHP Code Sniffer
 PhpStorm provides code style check through integration with the PHP Code Sniffer tool, which validates the code for consistence with a coding standard of your choice.
 
-Open an administrator cmd window and type
+1. Open an administrator cmd window and type:
+```
+>cd c:\path\to\xampp\php
+>pear install PHP_CodeSniffer
+```
 
-`>cd c:\path\to\xampp\php`
-
-`>pear install PHP_CodeSniffer`
-
-Once it's installed you need to tell PhpStorm to use it.
-
-File->Languages&Frameworks->PHP->Code Sniffer->Configuration->...
-
-Specify the path to the Code Sniffer file:
-
+2. Once it's installed you need to tell PhpStorm to use it.
+1. File->Languages&Frameworks->PHP->Code Sniffer->Configuration->...
+1. Specify the path to the Code Sniffer file:
 `path\to\xampp\php\phpcs.bat`
+
+## Setting up PHP Code Sniffer as a PhpStorm inspection
+
+1. File->Editor->Inspections
+1. Select "PHP Code Sniffer validation" check box under the PHP node.
+1. Select the Options you prefer.
+
+In this project the options chosen were "Severity: Weak Warning" and the "Coding standard: PSR2" as [recommended](http://stackoverflow.com/questions/21288459/whats-a-good-standard-to-use-with-php-codesniffer/) by the Code Sniffer developer.
+
 
 ## API
 We use Swagger with the addition of a plugin.
