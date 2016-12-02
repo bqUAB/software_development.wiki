@@ -3,6 +3,8 @@ Welcome to the Software Development wiki! This wiki is the documentation for the
 ## Background
 This is a project for the class of Software Development and Quality Assurance at the UAB. The web application tries to solve the surplus problem that a warehouse's storage system has; so we are developing a web app that can tell whether the product is in the catalogue or not. The web app will take into account parameters of classification such as gender, type of clothes, brand, color.
 
+To provide quality assurance with the web app we are going to use codestyle, metrics, white box testing, and black box testing.
+
 This wiki's scheme and layout is based on the Wiki Book [Non-Programmer's Tutorial for Python 2.6](https://en.wikibooks.org/w/index.php?title=Non-Programmer%27s_Tutorial_for_Python_2.6&stable=1)
 
 ## For contributors only
