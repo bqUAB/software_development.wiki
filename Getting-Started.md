@@ -9,7 +9,7 @@ We recommend (but it is not mandatory) the following development environment:
 
 ## Setting up GitHub in PhpStorm
 1. File->Settings->Version Control->GitHub
-1. Choose the **Auth Type**: Token
+1. Choose the "Auth Type:" Token
 1. Create API token
 1. Log in with your credentials.
 
@@ -53,6 +53,13 @@ PhpStorm provides code style check through integration with the PHP Code Sniffer
 
 In this project the options chosen were "Severity: Weak Warning" and the "Coding standard: PSR2" as [recommended](http://stackoverflow.com/questions/21288459/whats-a-good-standard-to-use-with-php-codesniffer/) by the Code Sniffer developer.
 
+## Running Code Sniffer in the batch mode
+
+To run the inspection of the code:
+
+1. Code->Inspect Code.
+2. Specify the inspection scope and profile.
+3. View the inspection results in the "Inspection" tool window.
 
 ## API
 We use Swagger with the addition of a plugin.
