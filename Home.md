@@ -9,4 +9,5 @@ This wiki's scheme and layout is based on the Wiki Book [Non-Programmer's Tutori
 
 ## For contributors only
 To edit the wiki you need to use GitHub's [markdown commands](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet), and you can use an alternative [Markdown Editor](https://jbt.github.io/markdown-editor/) for real-time visualization. More information about [GitHub Wikis](https://help.github.com/articles/about-github-wikis/).
+
 The web application process, discussions, decisions and related information is detailed in the [project tab](https://github.com/bqUAB/software_development/projects/1). More information about GitHub's projects [here](https://help.github.com/articles/about-projects/).
