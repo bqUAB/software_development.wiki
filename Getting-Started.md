@@ -6,6 +6,15 @@ We recommend (but it is not mandatory) the following development environment:
 1. **Web stack:** XAMPP. This software has a web server, php, and a mariaDB database.
 1. **Git:** You first need to create an account at GitHub.com and then download and install the GitHub software.
 
+## Codestyle
+Options available
+
+1. [Php Sniffer Tool](https://www.jetbrains.com/help/phpstorm/2016.2/using-php-code-sniffer-tool.html)
+1. [Php Checkstyle](https://github.com/PHPCheckstyle/phpcheckstyle)
+1. [Php Code checker](http://phpcodechecker.com/)
+1. [Php Beautifier](http://www.cleancss.com/php-beautify/?_ga=1.34520289.1710471924.1480661091)
+
+
 ## Google Drive
 This approach is not longer used. The reason is that Google Drive support for web servers has been deprecated.
 ~~For this web app we will use Google Drive for Windows to store the images in a public folder. This means that the images can be accessed by just pointing to a web address. To create a public folder in Google Drive:~~
