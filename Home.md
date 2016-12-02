@@ -8,5 +8,5 @@ To provide quality assurance with the web app we are going to use codestyle, met
 This wiki's scheme and layout is based on the Wiki Book [Non-Programmer's Tutorial for Python 2.6](https://en.wikibooks.org/w/index.php?title=Non-Programmer%27s_Tutorial_for_Python_2.6&stable=1)
 
 ## For contributors only
-To edit the wiki you need to use GitHub's [markdown commands](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet), and you can use an alternative . More information about [GitHub Wikis](https://help.github.com/articles/about-github-wikis/).
+To edit the wiki you need to use GitHub's [markdown commands](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet), and you can use an alternative [Markdown Editor](https://jbt.github.io/markdown-editor/) for real-time visualization. More information about [GitHub Wikis](https://help.github.com/articles/about-github-wikis/).
 The web application process, discussions, decisions and related information is detailed in the [project tab](https://github.com/bqUAB/software_development/projects/1). More information about GitHub's projects [here](https://help.github.com/articles/about-projects/).
