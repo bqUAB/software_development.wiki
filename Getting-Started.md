@@ -23,12 +23,19 @@ Setting the path for Windows 10:
 
 `C:\Users\<username>\AppData\Local\GitHub\PortableGit_<numbersandletters>\cmd\git.exe`
 
-## Creating a new project
+## Importing the GitHub repository as a PhpStorm project
 We need to create a new project from a GitHub repository.
 
 VCS->Checkout from Version Control->GitHub
 
 You choose the desired repository and clone it to your PhpStorm's Projects. For more information click [here](https://www.jetbrains.com/help/phpstorm/2016.2/cloning-a-repository-from-github.html).
+
+## Setting the PHP interpreter
+File->Languages&Frameworks->PHP->CLI Interpreter->...->+ (Green plus)->PHP executable->Other Local...
+
+Specify the path to the PHP executable:
+
+`path\to\xampp\php\php.exe`
 
 ## PHP Code Sniffer
 PhpStorm provides code style check through integration with the PHP Code Sniffer tool, which validates the code for consistence with a coding standard of your choice.
@@ -41,7 +48,7 @@ Open an administrator cmd window and type
 
 Once it's installed you need to tell PhpStorm to use it.
 
-File->Languages&Frameworks->Code Sniffer->Configuration->...
+File->Languages&Frameworks->PHP->Code Sniffer->Configuration->...
 
 Specify the path to the Code Sniffer file:
 
