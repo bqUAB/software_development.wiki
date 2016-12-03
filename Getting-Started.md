@@ -61,7 +61,15 @@ To run the inspection of the code:
 2. Specify the inspection scope and profile.
 3. View the inspection results in the "Inspection" tool window.
 
+## Metrics
+
+To analyze McCabe's [Cyclomatic Complexity](https://en.wikipedia.org/wiki/Cyclomatic_complexity/) we use the MetricsReloaded plugin.
+
+1. File->Default Settings->Plugins->Browse repositories->MetricsReloaded->Install
+2. Code->Calculate Metrics
+
 ## API
+
 We use Swagger with the addition of a plugin.
 
 File->Default Settings->Plugins->Browse repositories->Swagger Plugin->Install
