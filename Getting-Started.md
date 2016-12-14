@@ -65,8 +65,10 @@ To run the inspection of the code:
 
 To analyze McCabe's [Cyclomatic Complexity](https://en.wikipedia.org/wiki/Cyclomatic_complexity/) we use the MetricsReloaded plugin.
 
-1. File->Default Settings->Plugins->Browse repositories->MetricsReloaded->Install
+1. File->Settings->Plugins->Browse repositories->MetricsReloaded->Install
 2. Code->Calculate Metrics
+
+## PHP Unit Tests
 
 ## API
 
