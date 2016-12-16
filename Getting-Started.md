@@ -68,7 +68,8 @@ To analyze McCabe's [Cyclomatic Complexity](https://en.wikipedia.org/wiki/Cyclom
 1. File->Settings->Plugins->Browse repositories->MetricsReloaded->Install
 2. Code->Calculate Metrics
 
-## PHP Unit Tests
+## Setting up PHPUnit
+PhpStorm provides unit testing integration with PHPUnit tool, which is a programmer-oriented testing framework for PHP.
 
 ## API
 
