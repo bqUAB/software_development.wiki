@@ -1,0 +1,6 @@
+To develop this project, we create a MySQL DataBase using XAMPP, as we can see in the next image:
+![](https://postimg.org/image/vpsc8u86x/)
+db_warehouse Structure.
+
+Taking care of the normalization of the database by creating proper relational keys.
+
