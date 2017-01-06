@@ -63,7 +63,12 @@ To run the inspection of the code:
 
 ## Metrics
 
-To analyze McCabe's [Cyclomatic Complexity](https://en.wikipedia.org/wiki/Cyclomatic_complexity/) we use the MetricsReloaded plugin.
+To analyze McCabe's [Cyclomatic Complexity](https://en.wikipedia.org/wiki/Cyclomatic_complexity/) we use the PhpMetrics plugin.
+
+1. File->Settings->Plugins->Browse repositories->PhpMetrics->Install
+2. Code->Run PhpMetrics on selected folder
+
+To analyze Lines of Code (LOC) metrics we use the MetricsReloaded plugin.
 
 1. File->Settings->Plugins->Browse repositories->MetricsReloaded->Install
 2. Code->Calculate Metrics
